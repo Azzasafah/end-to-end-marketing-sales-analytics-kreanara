@@ -1,0 +1,24 @@
+paths:
+  raw_dir: datasets
+  staging_db: data/staging/kreanara_staging.db
+  processed_dir: data/processed
+  sql_dir: sql
+
+business_rules:
+  missing_channel_label: "Unknown / Unattributed"
+  missing_ad_spend_conversions_fill: 0
+  roas_breakeven_threshold: 1.0
+
+storage:
+  target: local_and_excel
+  excel_filename: Kreanara_Looker_Studio_Data.xlsx
+  # Optional cloud targets (copy this file to config/config.yaml and fill real values locally)
+  bigquery:
+    enabled: false
+    project_id: "your-gcp-project-id"
+    dataset_id: "kreanara_analytics"
+    credentials_path: "config/gcp_service_account.json"
+  google_sheets:
+    enabled: false
+    spreadsheet_id: "your-google-sheet-id"
+    credentials_path: "config/google_sheets_credentials.json"

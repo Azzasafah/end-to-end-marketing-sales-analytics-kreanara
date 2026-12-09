@@ -1,0 +1,50 @@
+# AI tooling and local assistant files
+.agents/
+.antigravity/
+.claude/
+.codex/
+.cursor/
+.gemini/
+.windsurf/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+anti-slop/
+*_Prompt.md
+*prompt*.md
+
+# Reference capstone documents
+Capstone_End_to_End_Sales_Analytics.pdf
+Capstone_Kreanara_Junior_Data_Business_ETL_Prompt.md
+
+# Credentials and local secrets
+.env
+.env.*
+!.env.example
+config/config.yaml
+*credentials*.json
+*service_account*.json
+*secret*.json
+*.pem
+*.key
+
+# Airflow runtime and logs
+logs/
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
+webserver_config.py
+
+# Staging database and Python artifacts
+data/staging/
+*.db
+*.sqlite
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
