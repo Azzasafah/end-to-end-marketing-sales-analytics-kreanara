@@ -7,7 +7,6 @@ services:
       AIRFLOW__CORE__EXECUTOR: SequentialExecutor
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
       AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
-      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/data/staging/airflow_meta.db
       AIRFLOW__WEBSERVER__SECRET_KEY: "${AIRFLOW_SECRET_KEY:-local-dev-secret-key}"
       PYTHONPATH: /opt/airflow
     volumes:
@@ -20,7 +19,7 @@ services:
       - ./docs:/opt/airflow/docs
       - ./logs:/opt/airflow/logs
     ports:
-      - "8080:8080"
+      - "${AIRFLOW_PORT:-8088}:8080"
     command: >
       bash -c "
       mkdir -p /opt/airflow/data/staging /opt/airflow/data/processed &&
