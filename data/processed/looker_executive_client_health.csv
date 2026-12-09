@@ -28,7 +28,7 @@ CLT026,PT Klinik Mandiri,Healthcare,Jakarta,Fajar Setiawan,2024-01-04,terminated
 CLT027,PT Estat Indonesia,Property,Jakarta,Reza Hartono,2023-08-06,active,40000000.0,12,1,276110692.0,32,8,3,7,53.47,6,46711210.0,303276.5,0.1692,-83.08,8628459.13,25.0,Active - Needs Optimization
 CLT028,PT Finansial Sentral,Fintech,Jakarta,Dewi Lestari,2021-04-14,active,17000000.0,9,0,219450926.0,11,2,2,2,49.45,3,16721611.0,344364.0,0.0762,-92.38,19950084.18,18.18,Active - Needs Optimization
 CLT029,PT Properti Indonesia,Property,Jakarta,Fajar Setiawan,2023-09-22,active,57000000.0,6,1,171913949.0,23,7,1,5,55.17,4,20702016.0,195920.5,0.1204,-87.96,7474519.52,30.43,Active - Needs Optimization
-CLT030,PT Pintar Nusantara,Education,Jakarta,Dewi Lestari,2023-02-16,active,26000000.0,8,3,244348079.0,40,6,3,6,60.95,4,19195604.0,383758.75,0.0786,-92.14,6108701.97,15.0,Active - Needs Optimization
+CLT030,PT Pintar Nusantara,Education,Jakarta,Dewi Lestari,2023-02-16,active,26000000.0,8,3,244348079.0,40,6,3,6,60.95,4,19195604.0,383758.75,0.0786,-92.14,6108701.98,15.0,Active - Needs Optimization
 CLT031,PT Cerdas Utama,Education,Jakarta,Fajar Setiawan,2023-05-17,active,41000000.0,15,4,354814319.0,89,15,3,21,52.29,8,31378902.0,285389.0,0.0884,-91.16,3986677.74,16.85,Active - Needs Optimization
 CLT032,PT Sajian Bersama,F&B,Semarang,Dewi Lestari,2021-04-30,terminated,32000000.0,7,1,168167498.0,37,13,4,6,49.86,11,55329273.0,192112.73,0.329,-67.1,4545067.51,35.14,Churned (Terminated)
 CLT033,PT Medis Nusantara,Healthcare,Bandung,Fajar Setiawan,2024-04-11,active,11000000.0,8,5,177273460.0,34,4,4,4,52.06,3,23097036.0,244963.67,0.1303,-86.97,5213925.29,11.76,Active - Needs Optimization
@@ -37,9 +37,9 @@ CLT035,PT Sentosa Global,FMCG,Jakarta,Sari Halim,2022-04-27,terminated,13000000.
 CLT036,PT Solusi Mandiri,Other,Surabaya,Dewi Lestari,2024-05-02,paused,79000000.0,8,2,217625421.0,39,9,3,8,53.54,7,33107104.0,218792.71,0.1521,-84.79,5580139.0,23.08,At-Risk (Paused)
 CLT037,PT Mitra Prima,Other,Jakarta,Hendra Nugroho,2024-04-10,active,89000000.0,5,1,118059262.0,32,5,2,4,54.03,4,7748873.0,445017.0,0.0656,-93.44,3689351.94,15.63,Active - Needs Optimization
 CLT038,PT Trend Digital,Fashion E-commerce,Jakarta,Reza Hartono,2022-10-06,active,96000000.0,8,1,216668517.0,24,3,2,8,43.83,3,10429943.0,254679.67,0.0481,-95.19,9027854.88,12.5,Active - Needs Optimization
-CLT039,PT Bumi Sejahtera,Property,Jakarta,Andi Saputra,2023-07-28,active,6000000.0,7,2,197700205.0,40,12,5,6,48.27,9,56605237.0,267582.11,0.2863,-71.37,4942505.13,30.0,Active - Needs Optimization
+CLT039,PT Bumi Sejahtera,Property,Jakarta,Andi Saputra,2023-07-28,active,6000000.0,7,2,197700205.0,40,12,5,6,48.28,9,56605237.0,267582.11,0.2863,-71.37,4942505.13,30.0,Active - Needs Optimization
 CLT040,PT Lezat Mandiri,F&B,Jakarta,Maya Permana,2022-06-28,active,69000000.0,7,0,164958576.0,51,13,5,10,56.9,9,51622872.0,299433.11,0.3129,-68.71,3234481.88,25.49,Active - Needs Optimization
-CLT041,PT Mode Mandiri,Fashion E-commerce,Jakarta,Maya Permana,2022-08-07,active,52000000.0,10,2,337500679.0,40,12,0,10,48.17,8,36468548.0,187019.5,0.1081,-89.19,8437516.97,30.0,Active - Needs Optimization
+CLT041,PT Mode Mandiri,Fashion E-commerce,Jakarta,Maya Permana,2022-08-07,active,52000000.0,10,2,337500679.0,40,12,0,10,48.18,8,36468548.0,187019.5,0.1081,-89.19,8437516.98,30.0,Active - Needs Optimization
 CLT042,PT Lezat Cemerlang,F&B,Surabaya,Dewi Lestari,2023-12-20,active,43000000.0,10,1,257058499.0,73,12,10,17,50.19,9,44658265.0,279007.89,0.1737,-82.63,3521349.3,16.44,Active - Needs Optimization
 CLT043,PT Fashion Bersama,Fashion E-commerce,Jakarta,Maya Permana,2021-08-01,paused,89000000.0,14,3,354877194.0,36,5,4,11,43.33,4,20656845.0,356507.25,0.0582,-94.18,9857699.83,13.89,At-Risk (Paused)
 CLT044,PT Sentosa Sejahtera,FMCG,Jakarta,Maya Permana,2024-02-08,paused,100000000.0,11,2,311255869.0,74,14,7,20,43.58,13,65452505.0,248116.0,0.2103,-78.97,4206160.39,18.92,At-Risk (Paused)
