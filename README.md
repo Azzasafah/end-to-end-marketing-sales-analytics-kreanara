@@ -1,6 +1,6 @@
 # End-to-End Marketing, Sales & Client Retention Analytics (Kreanara)
 
-An end-to-end analytics pipeline built with **Docker, Apache Airflow, Python, SQLite SQL, and Looker Studio** for **Kreanara**, a digital marketing agency managing 50 clients across 8 industries.
+An end-to-end analytics pipeline built with **Docker, Apache Airflow, Python, SQLite SQL, Looker Studio, and Power BI** for **Kreanara**, a digital marketing agency managing 50 clients across 8 industries.
 
 This project demonstrates both technical ETL automation and commercial decision-making across **Business Consulting, Marketing, Sales, and After-Sales (Client Retention)**.
 
@@ -59,10 +59,15 @@ end-to-end-marketing-sales-analytics-kreanara/
 │       ├── looker_lead_funnel_score.csv
 │       ├── looker_data_quality_audit.csv
 │       └── Kreanara_Looker_Studio_Data.xlsx
+├── powerbi/
+│   ├── kreanara_theme.json
+│   ├── dax_measures.dax
+│   └── power_query_m.pq
 └── docs/
     ├── architecture.png
     ├── business_insights_report.md
-    └── looker_studio_guide.md
+    ├── looker_studio_guide.md
+    └── powerbi_guide.md
 ```
 
 ## How to Run
@@ -90,9 +95,10 @@ python -m scripts.transform
 python -m scripts.load
 ```
 
-## Looker Studio Dashboard & Reports
+## BI Dashboards & Reports
 
 - **Looker Studio Dashboard:** `[Add Public Looker Studio Dashboard Link Here]` (follow [docs/looker_studio_guide.md](docs/looker_studio_guide.md) to import `data/processed/Kreanara_Looker_Studio_Data.xlsx` into Google Sheets and connect all 5 tabs).
+- **Power BI Desktop Setup:** Follow [docs/powerbi_guide.md](docs/powerbi_guide.md) using `powerbi/kreanara_theme.json`, `powerbi/dax_measures.dax`, and `data/processed/Kreanara_Looker_Studio_Data.xlsx`.
 - **Full 10-Point Business Consulting Report:** [docs/business_insights_report.md](docs/business_insights_report.md).
 
 ## Security & Configuration

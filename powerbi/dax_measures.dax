@@ -1,0 +1,68 @@
+-- Core DAX measures for Kreanara Power BI report.
+-- Create a dedicated "_Measures" table via Home > Enter Data, then paste each measure.
+
+Active Clients =
+CALCULATE(
+    DISTINCTCOUNT(Executive_Client_Health[client_id]),
+    Executive_Client_Health[contract_status] = "active"
+)
+
+Total Clients =
+DISTINCTCOUNT(Executive_Client_Health[client_id])
+
+Client Retention Rate =
+DIVIDE([Active Clients], [Total Clients], 0)
+
+Total Monthly Budget (IDR) =
+SUM(Executive_Client_Health[monthly_budget_idr])
+
+At-Risk Monthly Budget (Paused) =
+CALCULATE(
+    SUM(Executive_Client_Health[monthly_budget_idr]),
+    Executive_Client_Health[contract_status] = "paused"
+)
+
+Total Campaign Spend (IDR) =
+SUM(Campaign_Channel_Perf[actual_spend_idr])
+
+Total Recorded Revenue (IDR) =
+SUM(Campaign_Channel_Perf[total_revenue_idr])
+
+Blended ROAS =
+DIVIDE([Total Recorded Revenue (IDR)], [Total Campaign Spend (IDR)], 0)
+
+Profitable Campaigns =
+CALCULATE(
+    DISTINCTCOUNT(Campaign_Channel_Perf[campaign_id]),
+    Campaign_Channel_Perf[roas] >= 1
+)
+
+Over-Budget Campaigns =
+SUM(Campaign_Channel_Perf[is_over_budget])
+
+Total Leads =
+DISTINCTCOUNT(Lead_Funnel_Score[lead_id])
+
+Converted Leads =
+SUM(Lead_Funnel_Score[is_converted])
+
+Sales Conversion Rate =
+DIVIDE([Converted Leads], [Total Leads], 0)
+
+Average CPL (IDR) =
+DIVIDE([Total Campaign Spend (IDR)], [Total Leads], 0)
+
+Unattributed Leads =
+CALCULATE(
+    DISTINCTCOUNT(Lead_Funnel_Score[lead_id]),
+    Lead_Funnel_Score[attribution_status] = "Unattributed"
+)
+
+Missing Attribution % =
+DIVIDE([Unattributed Leads], [Total Leads], 0)
+
+Unattributed Revenue (IDR) =
+CALCULATE(
+    SUM(Lead_Funnel_Score[revenue_idr]),
+    Lead_Funnel_Score[attribution_status] = "Unattributed"
+)
