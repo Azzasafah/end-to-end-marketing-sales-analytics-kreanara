@@ -1,0 +1,13 @@
+table_name,issue_type,affected_rows,total_rows,affected_pct,severity,business_impact
+clients,Duplicate primary key (client_id),0,50,0.0,Pass,"Double-counted records inflate spend, leads, or revenue."
+campaigns,Duplicate primary key (campaign_id),0,500,0.0,Pass,"Double-counted records inflate spend, leads, or revenue."
+ad_spend,Duplicate primary key (spend_id),0,3000,0.0,Pass,"Double-counted records inflate spend, leads, or revenue."
+leads,Duplicate primary key (lead_id),0,2500,0.0,Pass,"Double-counted records inflate spend, leads, or revenue."
+conversions,Duplicate primary key (conv_id),0,400,0.0,Pass,"Double-counted records inflate spend, leads, or revenue."
+campaigns,Inconsistent channel naming (IG / casing variants),83,500,16.6,High,Splits Instagram metrics across separate rows and distorts channel ranking.
+campaigns,Campaign spend over budget (actual > budget),120,500,24.0,Medium,Signals pacing control gaps that affect client trust and margin.
+leads,Missing acquisition_channel (UTM blind spot),510,2500,20.4,High,Hides true lead source and weakens Marketing/Sales attribution claims.
+ad_spend,Missing daily conversions value,313,3000,10.43,Medium,Incomplete pixel/event logging understates conversion volume.
+campaigns vs ad_spend,"Spend discrepancy (> Rp 1,000) between tables",500,500,100.0,Medium,Reconciliation gap between campaign ledger and daily ad platform logs.
+conversions vs leads,Conversion date earlier than lead created_date,0,400,0.0,Pass,Indicates CRM/tracking timestamp sync issues across sales touchpoints.
+leads vs conversions,Converted leads missing from conversions table,128,513,24.95,Medium,Revenue may be under-reported when closed deals are not logged in conversions.
